@@ -1,0 +1,241 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+nav {
+    height: 60px;
+    background-color: #173c17;
+    color: white;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 0;
+    width: 100%;
+}
+
+.emojy {
+    height: 100%;
+    font-size: 40px;
+    position: absolute;
+    left: 0;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 100%;
+}
+
+.links a:nth-child(4) {
+    border-bottom: 1px solid white;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    margin-right: 30px;
+    cursor: pointer;
+}
+
+a:focus,
+a:hover {
+    border-bottom: 1px solid white;
+}
+
+.logo {
+    font-family: "Berkshire Swash", serif;
+    width: 20px;
+    font-size: 25px;
+    position: absolute;
+    right: 53px;
+}
+
+.search {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.search input {
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+    margin-right: 10px;
+    border: none;
+    outline: none;
+    background-color: #eee;
+    padding-left: 10px;
+}
+
+.search button {
+    width: 60px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background-color: #bbb;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+article {
+    background-color: #173c17;
+    border-radius: 10px;
+    position: relative;
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+article p {
+    font-size: 25px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    color: white;
+}
+article table {
+    width: 80%;
+    text-align: center;
+    color: white;
+}
+thead {
+    font-size: 20px;
+}
+thead th {
+    width: 100px;
+    border: 1px solid white;
+}
+tbody {
+    font-size: 17px;
+}
+article img {
+    width: 350px;
+    height: 280px;
+}
+
+@media (max-width: 380px) {
+    nav {
+        height: 65px;
+    }
+    nav .emojy {
+        display: none;
+    }
+    .links {
+        width: 300px;
+        display: flex;
+        margin-right: 50px;
+    }
+    .search input {
+        width: 250px;
+    }
+    article {
+        width: 95%;
+        padding: 10px;
+    }
+    article table {
+        width: 100%;
+    }
+    article img {
+        width: 320px;
+    }
+}
+
+@media (min-width: 380px) and (max-width: 480px) {
+    nav {
+        height: 65px;
+    }
+    nav .emojy {
+        display: none;
+    }
+    .links {
+        width: 300px;
+        display: flex;
+        margin-right: 50px;
+    }
+    .search input {
+        width: 270px;
+    }
+    article {
+        width: 95%;
+        padding: 10px;
+    }
+    article table {
+        width: 100%;
+    }
+}
+
+/* Small Devices (Tablets) */
+@media (min-width: 480px) and (max-width: 768px) {
+    .search input {
+        width: 400px;
+    }
+    article {
+        width: 95%;
+        padding: 10px;
+    }
+    article table {
+        width: 100%;
+    }
+}
+
+/* Medium Devices (Laptops) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .search input {
+        width: 500px;
+    }
+    article {
+        width: 95%;
+        padding: 10px;
+    }
+    article table {
+        width: 100%;
+    }
+}
+
+/* Large Devices (Desktops) */
+@media (min-width: 1024px) and (max-width: 1200px) {
+    .search input {
+        width: 500px;
+    }
+    article {
+        width: 95%;
+        padding: 10px;
+    }
+    article table {
+        width: 100%;
+    }
+}
+
+@media (min-width: 1200px) {
+    .search input {
+        width: 500px;
+    }
+    article {
+        width: 80%;
+        padding: 10px;
+    }
+    article table {
+        width: 100%;
+    }
+}

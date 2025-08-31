@@ -1,0 +1,451 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+main {
+    height: 100%;
+    position: relative;
+    width: 100%;
+}
+
+nav {
+    height: 60px;
+    background-color: #173c17;
+    color: white;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+}
+
+.emojy {
+    height: 100%;
+    font-size: 40px;
+    position: absolute;
+    left: 0;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 100%;
+}
+
+.links a:nth-child(2) {
+    border-bottom: 1px solid white;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    margin-right: 30px;
+    cursor: pointer;
+}
+
+a:focus,
+a:hover {
+    border-bottom: 1px solid white;
+}
+
+.logo {
+    font-family: "Berkshire Swash", serif;
+    width: 20px;
+    font-size: 25px;
+    position: absolute;
+    right: 53px;
+}
+
+section {
+    width: 100%;
+    height: 525.6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+section img {
+    width: 100%;
+    height: 100%;
+    opacity: 0.7;
+}
+
+section .titles {
+    position: absolute;
+    color: #173c17;
+    font-weight: 800;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.title {
+    font-size: 40px;
+}
+
+.title2 {
+    font-size: 30px;
+    width: 80%;
+    margin-top: 20px;
+    background-color: #dee4dd92;
+    padding: 5px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.light,
+.watering,
+.fertilizer,
+.heat, 
+.cleaning,
+.plants,
+.tips {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.light p,
+.watering p,
+.fertilizer p,
+.heat p,
+.cleaning p,
+.plants p,
+.tips p {
+    color: #173c17;
+    font-size: 40px;
+}
+
+.imgs {
+    width: 40%;
+    height: 100%;
+    background-color: #173c17;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+    margin: 40px;
+    border-radius: 20px;
+    position: relative;
+}
+
+
+.light img,
+.watering img,
+.fertilizer img,
+.heat img,
+.cleaning img,
+.plants img {
+    position: relative;
+    right: 30px;
+    width: 400px;
+}
+
+.light button,
+.watering button,
+.fertilizer button,
+.heat button,
+.cleaning button,
+.plants button {
+    border: none;
+    outline: none;
+    text-align: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 20px;
+    background-color: #83ad83;
+    position: absolute;
+    right: 20px;
+    cursor: pointer;
+}
+
+.light .icon,
+.watering .icon,
+.fertilizer .icon,
+.heat .icon,
+.cleaning .icon,
+.plants .icon {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    left: 20px;
+    top: 490px;
+}
+
+.light div:nth-child(4),
+.watering div:nth-child(4),
+.fertilizer div:nth-child(4),
+.heat div:nth-child(4),
+.cleaning div:nth-child(4),
+.plants div:nth-child(4),
+.tips div:nth-child(3) {
+    background-color: #173c17;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: 30px;
+    line-height: 30px;
+    width: 95%;
+}
+
+.fertilizer .imgs img,
+.heat .imgs img,
+.cleaning .imgs img,
+.plants .imgs img {
+    height: 280px;
+}
+
+.tips .icon {
+    position: absolute;
+    left: 30px;
+    top: 90px;
+}
+
+.footer {
+    background-color: #173c17;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    color: white;
+    height: 30px;
+}
+
+
+@media (max-width: 390px) {
+    nav {
+        height: 65px;
+    }
+    nav .emojy {
+        display: none;
+    }
+    .links {
+        width: 300px;
+        display: flex;
+        margin-right: 50px;
+    }
+    section {
+        text-align: center;
+        height: 800px;
+    }
+    .titles {
+        padding: 20px;
+    }
+    article {
+        text-align: center;
+    }
+    .imgs {
+        width: 300px;
+    }
+    .imgs img {
+        width: 220px;
+    }
+    .light .icon,
+    .watering .icon {
+        left: 0;
+        top: 440px;
+    }
+    .fertilizer .icon {
+        top: 540px;
+        left: 0;
+    }
+    .heat .icon {
+        left: 0;
+    }
+    .cleaning .icon {
+        top: 550px;
+        left: 0;
+    }
+    .plants .icon {
+        top: 520px;
+        left: 0;
+    }
+}
+
+@media (min-width: 390px) and (max-width: 480px) {
+    nav {
+        height: 65px;
+    }
+    nav .emojy {
+        display: none;
+    }
+    .links {
+        width: 300px;
+        display: flex;
+        margin-right: 50px;
+    }
+    section {
+        text-align: center;
+        height: 700px;
+    }
+    .titles {
+        padding: 20px;
+    }
+    article {
+        text-align: center;
+    }
+    .imgs {
+        width: 350px;
+    }
+    .imgs img {
+        width: 260px;
+    }
+    .light .icon,
+    .watering .icon {
+        left: 0;
+        top: 440px;
+    }
+    .fertilizer .icon {
+        top: 540px;
+        left: 0;
+    }
+    .heat .icon {
+        left: 0;
+    }
+    .cleaning .icon {
+        top: 500px;
+        left: 0;
+    }
+    .plants .icon {
+        top: 520px;
+        left: 0;
+    }
+}
+
+/* Small Devices (Tablets) */
+@media (min-width: 480px) and (max-width: 768px) {
+    section {
+        text-align: center;
+        height: 550px;
+    }
+    .titles {
+        padding: 20px;
+    }
+    article {
+        text-align: center;
+    }
+    .imgs {
+        width: 350px;
+    }
+    .imgs img {
+        width: 260px;
+    }
+    .light .icon,
+    .watering .icon {
+        left: 0;
+        top: 440px;
+    }
+    .fertilizer .icon {
+        top: 540px;
+        left: 0;
+    }
+    .heat .icon {
+        left: 0;
+    }
+    .cleaning .icon {
+        top: 500px;
+        left: 0;
+    }
+    .plants .icon {
+        top: 520px;
+        left: 0;
+    }
+}
+
+/* Medium Devices (Laptops) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    section {
+        text-align: center;
+        height: 550px;
+    }
+    .titles {
+        padding: 20px;
+    }
+    article {
+        text-align: center;
+    }
+    .imgs {
+        width: 350px;
+    }
+    .imgs img {
+        width: 260px;
+    }
+    .light .icon,
+    .watering .icon {
+        left: 0;
+        top: 440px;
+    }
+    .fertilizer .icon {
+        top: 540px;
+        left: 0;
+    }
+    .heat .icon {
+        left: 0;
+    }
+    .cleaning .icon {
+        top: 500px;
+        left: 0;
+    }
+    .plants .icon {
+        top: 520px;
+        left: 0;
+    }
+}
+
+/* Large Devices (Desktops) */
+@media (min-width: 1024px) and (max-width: 1200px) {
+    section {
+        text-align: center;
+        height: 550px;
+    }
+    .titles {
+        padding: 20px;
+    }
+    article {
+        text-align: center;
+    }
+    .imgs {
+        width: 350px;
+    }
+    .imgs img {
+        width: 260px;
+    }
+    .light .icon,
+    .watering .icon {
+        left: 0;
+        top: 440px;
+    }
+    .fertilizer .icon {
+        top: 540px;
+        left: 0;
+    }
+    .heat .icon {
+        left: 0;
+    }
+    .cleaning .icon {
+        top: 500px;
+        left: 0;
+    }
+    .plants .icon {
+        top: 520px;
+        left: 0;
+    }
+}
+
+@media (min-width: 1200px) {
+    
+}
